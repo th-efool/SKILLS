@@ -1,0 +1,6 @@
+interface:
+  display_name: "Idiot Memory"
+  short_description: "One-shot setup of a lean MEMORY/ knowledge base and unified agent instruction files"
+  default_prompt: "Use $idiot-memory to bootstrap (or upgrade) this repo's MEMORY/ folder, unify CLAUDE.md/AGENTS.md and other agent instruction files, add search-ignore boundaries, and install self-maintenance rules."
+policy:
+  allow_implicit_invocation: true
