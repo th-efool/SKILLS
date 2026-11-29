@@ -1,0 +1,6 @@
+interface:
+  display_name: "Idiot RepoHealth"
+  short_description: "Eliminate repo bloat, AI token waste, dead pipelines, and submodule rot"
+  default_prompt: "Use $idiot-repohealth to audit this repository for AI token waste, duplicate rules/docs, missing ignore boundaries, dead legacy code, and submodule/build issues, and summarize everything in a simple table."
+policy:
+  allow_implicit_invocation: true
