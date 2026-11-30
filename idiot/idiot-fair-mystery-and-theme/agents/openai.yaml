@@ -1,0 +1,6 @@
+interface:
+  display_name: "Idiot Fair Mystery and Theme"
+  short_description: "Turn a game's story into a fair, knowledge-gated mystery with a trustworthy detective log, real suspects, a thematic twist, and gameplay that enacts its theme (Outer Wilds-style)"
+  default_prompt: "Use $idiot-fair-mystery-and-theme to audit this game's mystery and meaning, write the hidden truth, design fair clue trails and knowledge gates, build the detective log, add suspects, red herrings and a thematic twist, plan capital-M Moments, rewrite and expand the lore, and test that the mystery is solvable and fair. Detect whether idiot-nonlinear-narrative-refactor has run and integrate with it."
+policy:
+  allow_implicit_invocation: true
