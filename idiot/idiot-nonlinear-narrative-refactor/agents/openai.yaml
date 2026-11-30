@@ -1,0 +1,6 @@
+interface:
+  display_name: "Idiot Non-Linear Narrative Refactor"
+  short_description: "Refactor a linear game story into a high-player-freedom playable story (atomic content, scopes, lead-unlocked episodes, evidence director, auto-playtesting)"
+  default_prompt: "Use $idiot-nonlinear-narrative-refactor to audit this game's narrative, redesign it around atomic content, scoped selection, lead-unlocked episodes and an evidence director, rewrite and expand the story, wire the runtime, and prove with an automated playthrough simulator that nobody ever gets stuck."
+policy:
+  allow_implicit_invocation: true
