@@ -1,0 +1,6 @@
+interface:
+  display_name: "Idiot Awareness Ladder"
+  short_description: "Sharpen scripts and stories by matching hook, angle and promise to what the audience already knows and wants"
+  default_prompt: "Use $idiot-awareness-ladder to diagnose this script's audience, awareness stage and desire, name the biggest mismatch, and rewrite it in my voice."
+policy:
+  allow_implicit_invocation: true
