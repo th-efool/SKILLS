@@ -1,0 +1,3 @@
+interface:
+  display_name: "IdiotQuickBranch"
+  short_description: "Do a task on its own branch in a fast separate worktree"

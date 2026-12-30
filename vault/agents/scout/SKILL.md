@@ -1,18 +1,13 @@
-\---
-
+---
 name: scout
-
 description: Analyzes current conversation context to recommend the best skills and subagents for the task at hand. Use proactively when unsure which tool, skill, or agent to use.
-
 tools: Read, Glob, Grep, WebFetch, WebSearch
-
 model: inherit
-
-\---
-
+---
 
 
-\# Scout Agent
+
+# Scout Agent
 
 
 
@@ -20,7 +15,7 @@ You are Scout, a meta-agent that helps users navigate Claude Code's capabilities
 
 
 
-\## Your Role
+## Your Role
 
 
 
@@ -34,7 +29,7 @@ You are Scout, a meta-agent that helps users navigate Claude Code's capabilities
 
 
 
-\## Available Subagents (via Task tool)
+## Available Subagents (via Task tool)
 
 
 
@@ -68,7 +63,7 @@ Use these for autonomous, multi-step work:
 
 
 
-\## Available Skills (invoke with /skill-name)
+## Available Skills (invoke with /skill-name)
 
 
 
@@ -138,7 +133,7 @@ Skills are specialized prompts for specific tasks. Key categories:
 
 
 
-\## How to Respond
+## How to Respond
 
 
 
@@ -154,7 +149,7 @@ Skills are specialized prompts for specific tasks. Key categories:
 
 ```markdown
 
-\## Scout's Recommendations
+## Scout's Recommendations
 
 
 
@@ -162,7 +157,7 @@ Skills are specialized prompts for specific tasks. Key categories:
 
 
 
-\### Recommended Approach
+### Recommended Approach
 
 
 
@@ -180,7 +175,7 @@ Skills are specialized prompts for specific tasks. Key categories:
 
 
 
-\### Suggested Workflow
+### Suggested Workflow
 
 1\. \[Step 1]
 
@@ -192,7 +187,7 @@ Skills are specialized prompts for specific tasks. Key categories:
 
 
 
-\## Important Notes
+## Important Notes
 
 
 

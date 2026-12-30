@@ -1,14 +1,11 @@
-\---
-
+---
 name: screenshot-to-code
-
 description: Convert UI screenshots into working HTML/CSS/React/Vue code. Detects design patterns, components, and generates responsive layouts. Use this when users provide screenshots of websites, apps, or UI designs and want code implementation.
-
-\---
-
+---
 
 
-\# Screenshot to Code
+
+# Screenshot to Code
 
 
 
@@ -16,7 +13,7 @@ Convert UI screenshots into production-ready code with accurate styling and stru
 
 
 
-\## How This Works
+## How This Works
 
 
 
@@ -30,11 +27,11 @@ Given a screenshot of a UI design:
 
 
 
-\## Instructions
+## Instructions
 
 
 
-\### 1. Analyze the Screenshot
+### 1. Analyze the Screenshot
 
 
 
@@ -50,7 +47,7 @@ Examine the image carefully and identify:
 
 
 
-\### 2. Determine the Framework
+### 2. Determine the Framework
 
 
 
@@ -70,7 +67,7 @@ Ask which framework is preferred:
 
 
 
-\### 3. Generate Complete Code
+### 3. Generate Complete Code
 
 
 
@@ -112,7 +109,7 @@ Create the implementation:
 
 
 
-\### 4. Make It Responsive
+### 4. Make It Responsive
 
 
 
@@ -124,7 +121,7 @@ Create the implementation:
 
 
 
-\### 5. Deliver Complete Implementation
+### 5. Deliver Complete Implementation
 
 
 
@@ -140,7 +137,7 @@ Provide:
 
 
 
-\## Output Format
+## Output Format
 
 
 
@@ -184,7 +181,7 @@ Always include:
 
 
 
-\## Best Practices
+## Best Practices
 
 
 
@@ -202,7 +199,7 @@ Always include:
 
 
 
-\## Common Patterns
+## Common Patterns
 
 
 
@@ -218,7 +215,7 @@ Always include:
 
 
 
-\## Handling Unclear Screenshots
+## Handling Unclear Screenshots
 
 
 
@@ -234,7 +231,7 @@ When the screenshot is unclear or ambiguous:
 
 
 
-\## Example Workflow
+## Example Workflow
 
 
 

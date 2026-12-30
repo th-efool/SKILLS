@@ -1,0 +1,3 @@
+interface:
+  display_name: "SkillVault"
+  short_description: "Find and use any archived skill by name or by task"

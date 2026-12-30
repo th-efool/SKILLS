@@ -1,7 +1,7 @@
-# Animation
+# Sources of the video and Three.js skills
 
 Third-party skills for 3D, video and motion work, copied unmodified from their authors.
-Each folder carries its upstream license.
+They are in `vault/video`, `vault/threejs` and `vault/engineering`. Each folder carries its upstream license.
 
 | Skill | Source (commit) | License |
 |-------|-----------------|---------|
@@ -10,13 +10,6 @@ Each folder carries its upstream license.
 | `rea-video` | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) (80deb2b) | Apache-2.0 |
 | `shot-director` | [AustinZ21/cinematic-skills](https://github.com/AustinZ21/cinematic-skills) (0e5b3fe) | MIT |
 | `webapp-testing` | [anthropics/skills](https://github.com/anthropics/skills) (719bc4d) | Apache-2.0 |
-
-## Install
-
-```powershell
-.\install.ps1              # current user
-.\install.ps1 -AllUsers    # every Windows user, from an Administrator PowerShell
-```
 
 ## Runtime requirements
 

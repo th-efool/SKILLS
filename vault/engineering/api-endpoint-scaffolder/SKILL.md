@@ -1,18 +1,15 @@
-\---
-
+---
 name: api-endpoint-scaffolder
-
 description: Generate REST API endpoints with proper structure, validation, error handling, and types. Use when creating new API routes, endpoints, or backend services.
-
-\---
-
-
-
-\# API Endpoint Scaffolder
+---
 
 
 
-\## Instructions
+# API Endpoint Scaffolder
+
+
+
+## Instructions
 
 
 
@@ -30,11 +27,11 @@ When creating a new API endpoint:
 
 
 
-\## Templates
+## Templates
 
 
 
-\### Next.js App Router (TypeScript)
+### Next.js App Router (TypeScript)
 
 
 
@@ -126,7 +123,7 @@ export async function POST(request: NextRequest) {
 
 
 
-\### Express (TypeScript)
+### Express (TypeScript)
 
 
 
@@ -176,7 +173,7 @@ export default router;
 
 
 
-\## Best Practices
+## Best Practices
 
 
 
