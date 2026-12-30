@@ -16,7 +16,7 @@
 
 This repository brings together reusable, task-focused AI skills for software engineering, UI/UX design, agent orchestration, security, business operations, marketing, strategy, and everyday productivity. Each skill provides structured instructions that help a compatible assistant perform a specific workflow more consistently.
 
-The collection includes **156 skills**, sorted into folders. Most are self-contained `SKILL.md` files and require no build step or package installation.
+The collection includes **158 skills**, sorted into folders. Most are self-contained `SKILL.md` files and require no build step or package installation.
 
 > **Attribution:** This repository includes a collection originally documented as the [Claude Skills Library by OneWave AI](https://github.com/OneWave-AI/claude-skills). Refer to the individual files and upstream project for original authorship and licensing details.
 
@@ -81,6 +81,8 @@ In [`always-on/`](always-on)
 |-------|--------------|
 | [`agent-army`](always-on/agent-army) | 2-layer parallel agent hierarchy for large tasks at maximum speed |
 | [`caveman`](always-on/caveman) | Ultra-short replies that save output tokens |
+| [`idiot-design-director`](always-on/idiot-design-director) | Give a page, feature or whole site a concept and look of its own, far from generic or AI-made, and carry it… |
+| [`idiot-dont-concave`](always-on/idiot-dont-concave) | Keeps work from caving in on one direction while other things that matter get ignored |
 | [`idiot-hand-off-guide`](always-on/idiot-hand-off-guide) | One file with exact code and steps for another model to carry out |
 | [`idiot-hand-off-manager`](always-on/idiot-hand-off-manager) | Carries out hand-off guides with several agents in the right order |
 | [`idiot-quick-branch`](always-on/idiot-quick-branch) | Do a task in its own fast git worktree and branch, with small meaningful commits along the way, without a… |
