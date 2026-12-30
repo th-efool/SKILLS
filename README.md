@@ -16,7 +16,7 @@
 
 This repository brings together reusable, task-focused AI skills for software engineering, UI/UX design, agent orchestration, security, business operations, marketing, strategy, and everyday productivity. Each skill provides structured instructions that help a compatible assistant perform a specific workflow more consistently.
 
-The collection includes **158 skills**, sorted into folders. Most are self-contained `SKILL.md` files and require no build step or package installation.
+The collection includes **159 skills**, sorted into folders. Most are self-contained `SKILL.md` files and require no build step or package installation.
 
 > **Attribution:** This repository includes a collection originally documented as the [Claude Skills Library by OneWave AI](https://github.com/OneWave-AI/claude-skills). Refer to the individual files and upstream project for original authorship and licensing details.
 
@@ -87,6 +87,7 @@ In [`always-on/`](always-on)
 | [`idiot-hand-off-manager`](always-on/idiot-hand-off-manager) | Carries out hand-off guides with several agents in the right order |
 | [`idiot-quick-branch`](always-on/idiot-quick-branch) | Do a task in its own fast git worktree and branch, with small meaningful commits along the way, without a… |
 | [`idiot-repohealth`](always-on/idiot-repohealth) | Finds repository bloat and wasted AI tokens, then cleans up safely |
+| [`idiot-ui-polish`](always-on/idiot-ui-polish) | Redesign a flat screen or component so the eye lands on what matters: turns 'Label: value' lists into cards… |
 | [`idiot-ux-upgrade`](always-on/idiot-ux-upgrade) | Investigate, research, plan phone and computer separately, build, test with real input, open a PR |
 | [`skill-vault`](always-on/skill-vault) | Finds and loads archived skills that are not listed here |
 | [`sub-agent-orchestrator`](always-on/sub-agent-orchestrator) | Parent/child agent orchestration with task delegation |
