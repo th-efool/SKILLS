@@ -16,6 +16,19 @@ Go through every screen and state, both devices. For each finding ask where else
 - A new copy of something the product already does better elsewhere.
 - Old content that opens differently or loses a part.
 
+## Pictures that say "made by AI"
+The owner about a page of generated floating islands: "this type of aesthetic screams AI generated."
+- Signs: floating islands, tiny worlds with every leaf and brick drawn, a row of cut-out objects in one glossy style, handwriting labels under each, things that hang in the air for no reason, texture everywhere.
+- First ask what the page has that is true (times, people, places, progress) and let that be the picture. A drawing of live facts cannot be anybody else's.
+- If a picture is needed, let it be one quiet scene that something stands in front of, never a set of ornaments.
+
+## Ick
+The owner, seeing a black hole on a waitlist: "you are alienating a wide audience… imagine I'm interested in drawing."
+- Read each first screen as three very different people. Does any example, picture, word or button say "this is for others"? One niche subject does. So do two big buttons for tools only office workers or programmers use.
+- Examples for a wide audience: things nearly everybody likes, several of them, taking turns. Specific and lively, not bland: "Draw a cat that looks alive", not "Learn anything".
+- Search for every copy: sample data in your own drawings, link previews, emails, empty pages, the landing page. People judge a drawing by its sample words, so choose those just as carefully.
+- Also: cringe jokes, false closeness, showing people's private data back to them, fake numbers.
+
 ## Hard to read
 - Run `scripts/contrast.mjs` for every text on every fill, also faded. Colours chosen automatically must be safe whatever is chosen.
 - Text on pictures, dates, placeholders, finished items, the keyboard focus.
@@ -41,6 +54,9 @@ Go through every screen and state, both devices. For each finding ask where else
 - Does the page show people things they already know or have, instead of the next useful step?
 
 ## Whole
+- What does this page badly need that does not exist (a way to reset a password)? Never draw a dead link; raise it early.
+- Reach hidden states by faking the server's replies inside the page, so nothing real is sent. Then do the main job once for real on a local copy.
+- Eight sizes: 320x568, 360x640, 768x1024, 800x360, 1024x600, 1366x650, 1920x1080, 2560x1080.
 - Empty, loading, error, full, signed out, read-only, first visit, coming back after a week.
 - The step before and the step after this page: does the change feel like the same product?
 - Reduced motion, keyboard only, screen reader names, touch targets of 44px.

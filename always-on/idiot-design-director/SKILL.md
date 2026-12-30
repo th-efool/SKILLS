@@ -35,12 +35,38 @@ Keep the phases on the visible task list. Phases 1 to 7 make the design, 8 to 10
 - **Where to stop:** if the user asked for ideas or a concept only, stop after phase 7. Otherwise show the concept board and go straight on to the prototype, which costs nothing to throw away. Before the real page is replaced, the user must have seen the design and not objected, or have said clearly beforehand that you should build it to the end without them.
 - If `references/projects/<repository name>.md` exists here or in `idiot-ux-upgrade`, read it: setup, helpers and the owner's taste.
 
+## The gate: beat what is there, or say so
+
+A run of this skill once replaced a signup page with a worse one and reported 7.8 out of 10. Its owner: "existing auth is way better… be humble, if you can't top the current just say it, not pull this fake work." The judges had seen only the new design. So:
+
+- **The newest current page is always one of the candidates**: fetch the main branch first, photograph the page as it is now, and enter it in the fight and in every scoring round, unlabelled, same states, same content.
+- **The question is "which would you keep?", never "how good is this?"** Ask at least three fresh judges, in different orders. The new one needs a clear win on the page's job as well as on looks. A tie means the current page stays.
+- **Look at it in the order people arrive.** Give judges the page before and the page after beside each candidate. The same big picture, colours and trick a third time is tiring, however good each one is alone. Matching the product means belonging, not repeating.
+- **First write down what the current page does that yours does not** (explains the product, shows steps, offers choices). Losing one of those needs a better replacement, not a prettier surface.
+- **Fields, buttons and lists that people know stay as people know them**, unless changing them makes the job faster.
+- **Name the size of the work honestly.** New words, a swapped picture and moved spacing are a touch-up. Never call it a redesign.
+- **"I could not beat it" is a good result.** Say it early, with the two or three real faults worth fixing, and stop there.
+
+- **Judge each page on its own.** One idea can win a room and lose the list that leads to it. Drop it where it loses; do not spread it for the sake of matching.
+- **Carry over what the idea means, not its look.** When asked to do it like another page, find what a gesture says there (touching means joined) and ask what that would mean here (touching the clock means in the round).
+- **Fill the current page before comparing.** Same people, tidy panels, its best state. Pages people sit in for hours are also judged after a minute of nobody touching them.
+
+- **List every feature the current page has, and tick each one off in the build.** A redesign keeps all of them at least. A demo that leaves some out must say which, or it reads as taking them away.
+- **The background is part of the design.** Try at least three made for the new surfaces, on the real page with real content, before choosing. New tiles over an old picture look off, whatever the tiles are like. Leave it quiet where panels stand, and let it decide the light and dark colours.
+- **Text about a person must show what kind it is.** Put a task, a status and a message beside the same person and ask a stranger which is which. Use one line, a different shape for each kind, and nothing that shrinks to "T…" in a full room.
+
+## 0. Which pages need this at all
+
+With several pages, sort them first: one with a strong idea and some faults gets only its faults fixed; one that could be anybody's gets the full run. Replacing something that works is caving in too.
+
 ## 1. Brief
 
 Write it in a page. Everybody who works on this reads it.
 
 - **What the area is for**, in one sentence about the person, not the feature. Look at every version of it (the other device, the neighbouring pages) and at what it leads to. A beautiful page with the wrong job is a failure: once, a phone home page became a shelf of courses people already followed, when its job was to ask what they wanted to learn next.
 - **The ordinary moment**: who arrives, wanting what, with how much patience. Add day 1 (empty), day 7 and day 90 (full).
+- **How people get here, and what the page can already know**: the page before, the return address, a saved draft, whether they were here before. A signup page became personal simply by repeating what the visitor had just typed.
+- **Who must not feel shut out.** List three very different visitors (someone who draws, someone of 55 who cooks, a maths student). Every example, picture and button on a first screen is read as "this is who it is for". See "Ick" in `references/sweep.md`.
 - **The two or three goals**, ranked, in the user's words.
 - **Limits**: what the user rejected, now or earlier, quoted. Also what they praised, which must survive.
 - **What already works and may not get worse.** List the features and states now, from the code. New designs quietly lose timers, links, shortcuts and settings, and people notice that before they notice the beauty.
@@ -80,7 +106,7 @@ Reject on sight, and ask again: a metaphor in costume (desks, maps, space, paper
 - Put all concepts in one neutral page, same length each, with the research facts and earlier rejections.
 - Two judges who want **opposite** things, neither an author: an impatient everyday person (first minute, day 7, day 90) and a demanding design director (would I recognise it from one cropped screenshot, has it been seen before and where, does it survive ugly real content, does the look come from the use).
 - Both must attack each concept's worst failure, name one winner, say which parts of the losers to take and what to **delete from the winner**, and challenge what all concepts share. Four concepts once sat on the same cream background; nobody had chosen it, and it was the worn-out look of the year.
-- You decide. Agreement is a strong sign; if they split, the ordinary moment wins. Take a loser's part only when it fixes a named weakness of the winner.
+- You decide. Agreement is a strong sign. Judges may name different winners and still describe the same page; compare what they keep and delete, not only the names. If they really split, the ordinary moment wins. Take a loser's part only when it fixes a named weakness of the winner.
 
 If no concept is clearly better than what exists, say so and make new ones from new starting points. Nursing a weak winner costs more.
 
@@ -91,7 +117,7 @@ Write `rules.md`: the one idea in one sentence, background, colours with their j
 Read `references/drawing.md` first; it has the Figma order, prompt patterns and traps.
 
 1. **Generated images** for the feeling, at least: the first minute, the ordinary busy day, the best moment, and the phone. Two rounds are usually enough. If Figma or its credits are not available, skip to step 2 and say so.
-2. **Exact screens** in HTML at real size from `rules.md`, with real type, the product's own pictures and believable content, including ugly content. Overlaps, cut-off words and odd corners are fixed here.
+2. **Exact screens** in HTML at real size from `rules.md`, with real type, the product's own pictures and believable content, including ugly content. Overlaps, cut-off words and odd corners are fixed here. Prefer the product's own art to generated art, and put ugly real words into every headline that has a gap in it ("Let's start on ___") before anyone scores it.
 3. **Into Figma** as editable layers, named and arranged, with the older rounds on their own page.
 
 Spend the most care on the ordinary screens. They are always plainer than the showpiece, and people live in them.
@@ -100,7 +126,7 @@ Draw the phone from a blank page. It is its own product with its own order and m
 
 ## 7. Score it cold
 
-- A new judge each round, who sees only the images and the goals: not your reasons, not the last score, not which round it is. They score each screen, list visible defects and the exact change for each.
+- A new judge each round, who sees only the images and the goals: not your reasons, not the last score, not which round it is. They score each screen, its words, and how welcome three different visitors would feel, list visible defects and the exact change for each.
 - Fix the causes. Look for defects that break the idea itself (a thing changes colour between screens, two states look alike) before polish.
 - Stop when a round brings no new kind of defect, or when what is left can only be answered by using it. Do not buy a higher number with gentler judges, and report the real one.
 - If two rounds bring the same complaint, change the concept or the rule behind it, not the pixels.
@@ -134,4 +160,4 @@ Expect several rounds with the user after this. They are part of the design: the
 
 ## Tell the user
 
-Plain words, no design talk: the idea in one sentence, what they can do now, the honest score and who gave it, what was not tried, and the links. Never call it world class yourself.
+Plain words, no design talk: the idea in one sentence, what they can do now, the honest score and who gave it, what was not tried, and the links. Never call it world class yourself. Never give a score without saying what it was compared with.

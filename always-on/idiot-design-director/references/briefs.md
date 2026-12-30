@@ -49,6 +49,12 @@ Do not tell an author about the other starting points.
 
 Do not mention earlier rounds, earlier scores or the score you hope for.
 
+## Keep or replace (three fresh judges, order changed for each)
+
+> People arrive at this page straight after <page before: image>. Two or three versions of it follow: A, B, C <images, same state and content>. You are <a person with the ordinary moment>. Which one would you keep, and why? Which is most tiring after the page before? What does each explain or offer that the others lose? Which parts look odd or unfamiliar? If the difference is small, say so. Under 200 words.
+
+Do not say which is the current one, which is new, or who made them.
+
 ## Fresh eyes on the working thing
 
 > You have never seen this. Open <address>. You want to <ordinary moment>. Say what you try first, what you expected, what happened, and where you hesitated. No suggestions until the end, then only three.
