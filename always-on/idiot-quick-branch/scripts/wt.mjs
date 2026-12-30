@@ -62,6 +62,14 @@ function link(donor, tree) {
   fs.writeFileSync(linkMark(tree), donor);
 }
 
+const modules = (tree) => tried(() => git(tree, 'config', '-f', '.gitmodules', '--get-regexp', '\\.path$')).split(/\r?\n/).filter(Boolean).map((line) => line.slice(line.indexOf(' ') + 1)).filter((at) => fs.existsSync(path.join(tree, at, '.git')));
+const changed = (tree, ...more) => execFileSync('git', ['status', '--porcelain', ...more], { cwd: tree, encoding: 'utf8', maxBuffer: 1 << 28 }).split(/\r?\n/).filter(Boolean);
+const output = /^ M ("?)(dist|build)\//;
+/** Files of a submodule that an install or build wrote again. */
+const built = (tree) => changed(tree).filter((one) => output.test(one)).map((one) => one.slice(3).replaceAll('"', ''));
+/** Work that would be lost, also inside submodules; rebuilt output does not count. */
+const unsaved = (tree) => [...changed(tree, '--ignore-submodules=dirty'), ...modules(tree).flatMap((at) => changed(path.join(tree, at)).filter((one) => !output.test(one)).map((one) => `${one}   (in ${at})`))].join('\n');
+
 function submodules(tree) {
   if (!fs.existsSync(path.join(tree, '.gitmodules'))) return;
   for (const line of tried(() => git(tree, 'config', '-f', '.gitmodules', '--get-regexp', '\\.path$')).split(/\r?\n/).filter(Boolean)) {
@@ -98,7 +106,7 @@ if (command === 'start') {
   const lock = Object.keys(LOCKS).map((file) => ({ file, id: tried(() => git(main, 'rev-parse', '-q', '--verify', `${base}:${file}`)) })).find(({ id }) => id);
 
   // 1. A parked one, best with the same packages. Renaming its note takes it: only one can win.
-  const parked = trees().filter((tree) => stateOf(tree) === 'parked' && !tried(() => git(tree, 'status', '--porcelain'), 'x'));
+  const parked = trees().filter((tree) => stateOf(tree) === 'parked' && !tried(() => unsaved(tree), 'x'));
   parked.sort((a, b) => Number(installed(b) === lock?.id) - Number(installed(a) === lock?.id));
   const donor = lock && donorFor(lock.id);
   for (const tree of parked) {
@@ -141,15 +149,17 @@ if (command === 'start') {
 } else if (command === 'park') {
   if (!stateOf(here)) stop('Not a worktree of this script.');
   if (stateOf(here) === 'parked') { console.log('Already parked.'); process.exit(0); }
-  const open = git(here, 'status', '--porcelain');
+  const open = unsaved(here);
   if (open) stop(`Commit or throw away these first:\n${open}`);
   const branch = git(here, 'branch', '--show-current');
+  // Rebuilt output goes back, so the next task can move the submodules.
+  for (const at of modules(here)) for (const one of built(path.join(here, at))) git(path.join(here, at), 'checkout', '-q', '--', one);
   git(here, 'switch', '-q', '--detach');
   fs.renameSync(note(here, 'busy'), note(here, 'parked'));
   console.log(`Parked. The branch ${branch} keeps its commits.`);
 } else if (command === 'remove') {
   if (!stateOf(here)) stop('Not a worktree of this script.');
-  const open = git(here, 'status', '--porcelain');
+  const open = unsaved(here);
   if (open) stop(`Commit or throw away these first:\n${open}`);
   if (!git(here, 'branch', '--show-current') && !git(here, 'branch', '-a', '--contains', 'HEAD').split(/\r?\n/).some((one) => one && !one.includes('('))) stop('Its last commits are on no branch.');
   // Links go first, by themselves: nothing may follow them into the other checkout.
